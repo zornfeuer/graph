@@ -6,6 +6,7 @@ pub struct Plan {
     pub order: Vec<VertexId>,
     pub critical: Vec<VertexId>,
     pub makespan: u64,
+    /// Indexed by VertexId::index(), independently of execution order.
     pub times: Vec<Time>,
 }
 
@@ -24,14 +25,14 @@ pub fn critical_path<G: Vertices + Outgoing + Data>(
         let time = &mut times[u.index()];
         let finish = time
             .start
-            .checked_add(duration(g.get(u).unwrap()))
+            .checked_add(duration(g.get(u).expect("vertex from topological order")))
             .ok_or(PlanError::Overflow)?;
         time.finish = finish;
-        if end.is_none() || finish >= makespan {
+        if finish >= makespan {
             end = Some(u);
             makespan = finish
         }
-        for (v, _) in g.outgoing(u).unwrap() {
+        for (v, _) in g.outgoing(u).expect("vertex from topological order") {
             let i = v.index();
             if parent[i].is_none() || finish > times[i].start {
                 times[i].start = finish;

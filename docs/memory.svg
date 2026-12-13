@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380"><rect width="800" height="380" fill="white"/>
+<text x="32" y="32" text-anchor="start" fill="#162943" font-family="Arial,sans-serif" font-size="20">Память графа · 8192 вершины, МиБ</text>
+<text x="180" y="66" text-anchor="start" fill="#087766" font-family="Arial,sans-serif" font-size="16">После построения</text>
+<text x="405" y="66" text-anchor="start" fill="#2855a2" font-family="Arial,sans-serif" font-size="16">Пик</text>
+<text x="155" y="117" text-anchor="end" fill="#162943" font-family="Arial,sans-serif" font-size="14">Embedded</text>
+<rect x="175" y="90" width="272.7777099609375" height="18" fill="#087766"/>
+<text x="456.7777099609375" y="104" text-anchor="start" fill="#162943" font-family="Arial,sans-serif" font-size="14">2.48</text>
+<rect x="175" y="113" width="272.7777099609375" height="18" fill="#2855a2"/>
+<text x="456.7777099609375" y="127" text-anchor="start" fill="#162943" font-family="Arial,sans-serif" font-size="14">2.48</text>
+<text x="155" y="185" text-anchor="end" fill="#162943" font-family="Arial,sans-serif" font-size="14">Separate</text>
+<rect x="175" y="158" width="272.7777099609375" height="18" fill="#087766"/>
+<text x="456.7777099609375" y="172" text-anchor="start" fill="#162943" font-family="Arial,sans-serif" font-size="14">2.48</text>
+<rect x="175" y="181" width="272.7777099609375" height="18" fill="#2855a2"/>
+<text x="456.7777099609375" y="195" text-anchor="start" fill="#162943" font-family="Arial,sans-serif" font-size="14">2.48</text>
+<text x="155" y="253" text-anchor="end" fill="#162943" font-family="Arial,sans-serif" font-size="14">CSR из Separate</text>
+<rect x="175" y="226" width="247.49832153320312" height="18" fill="#087766"/>
+<text x="431.4983215332031" y="240" text-anchor="start" fill="#162943" font-family="Arial,sans-serif" font-size="14">2.25</text>
+<rect x="175" y="249" width="300.2760314941406" height="18" fill="#2855a2"/>
+<text x="484.2760314941406" y="263" text-anchor="start" fill="#162943" font-family="Arial,sans-serif" font-size="14">2.73</text>
+<text x="155" y="321" text-anchor="end" fill="#162943" font-family="Arial,sans-serif" font-size="14">CSR из Embedded</text>
+<rect x="175" y="294" width="247.49832153320312" height="18" fill="#087766"/>
+<text x="431.4983215332031" y="308" text-anchor="start" fill="#162943" font-family="Arial,sans-serif" font-size="14">2.25</text>
+<rect x="175" y="317" width="520.2760314941406" height="18" fill="#2855a2"/>
+<text x="704.2760314941406" y="331" text-anchor="start" fill="#162943" font-family="Arial,sans-serif" font-size="14">4.73</text></svg>

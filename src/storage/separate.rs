@@ -20,8 +20,8 @@ impl<V, E> Separate<V, E> {
     pub(super) fn edge_count(&self) -> usize {
         self.rows.iter().map(Vec::len).sum()
     }
-    pub(super) fn into_rows(self) -> impl Iterator<Item = (V, Row<E>)> {
-        self.values.into_iter().zip(self.rows)
+    pub(super) fn into_parts(self) -> (Vec<V>, Vec<Row<E>>) {
+        (self.values, self.rows)
     }
 }
 

@@ -3,6 +3,7 @@
 pub struct VertexId(usize);
 
 impl VertexId {
+    /// Unchecked graph-local index. Membership is checked on access.
     pub const fn from_index(index: usize) -> Self {
         Self(index)
     }

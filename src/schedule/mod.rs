@@ -51,10 +51,13 @@ impl<G: Data<Value = Task>> Scheduler<G> {
     }
 }
 
-impl<G: Vertices + Outgoing + Data<Value = Task>> Scheduler<G> {
+impl<G: Vertices + Outgoing> Scheduler<G> {
     pub fn has_cycle(&self) -> bool {
         has_cycle(&self.0)
     }
+}
+
+impl<G: Vertices + Outgoing + Data<Value = Task>> Scheduler<G> {
     pub fn plan(&self) -> Result<Plan, PlanError> {
         critical_path(&self.0, |t| t.duration)
     }

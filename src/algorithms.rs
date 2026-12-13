@@ -1,6 +1,6 @@
 //! Dense IDs and valid edge targets are required. Bounds assume O(1) row access.
 use crate::{Invalid, Outgoing, VertexId, Vertices};
-use std::collections::VecDeque;
+
 /// Reachable vertices in breadth-first order. O(V + E_reachable) time, O(V) space.
 pub fn bfs(g: &(impl Vertices + Outgoing), start: VertexId) -> Result<Vec<VertexId>, Invalid> {
     let mut seen = vec![false; g.len()];
@@ -17,6 +17,7 @@ pub fn bfs(g: &(impl Vertices + Outgoing), start: VertexId) -> Result<Vec<Vertex
     }
     Ok(order)
 }
+
 /// DFS preorder. O(V + E_reachable) time, O(V) space for constant-sized row iterators.
 pub fn dfs(g: &(impl Vertices + Outgoing), start: VertexId) -> Result<Vec<VertexId>, Invalid> {
     let mut stack = vec![g.outgoing(start)?];
@@ -39,25 +40,29 @@ pub fn dfs(g: &(impl Vertices + Outgoing), start: VertexId) -> Result<Vec<Vertex
 #[error("directed cycle")]
 pub struct Cycle;
 pub(crate) fn indegrees(g: &(impl Vertices + Outgoing)) -> Vec<usize> {
-    let mut d = vec![0; g.len()];
+    let mut remaining = vec![0; g.len()];
     for u in g.vertices() {
         for (v, _) in g.outgoing(u).expect("vertex from graph") {
-            d[v.index()] += 1
+            remaining[v.index()] += 1
         }
     }
-    d
+    remaining
 }
+
 /// Kahn's algorithm over all components. O(V + E) time and O(V) space.
 pub fn topological(g: &(impl Vertices + Outgoing)) -> Result<Vec<VertexId>, Cycle> {
-    let mut d = indegrees(g);
-    let mut ready: VecDeque<_> = g.vertices().filter(|v| d[v.index()] == 0).collect();
+    let mut remaining = indegrees(g);
+    // The unprocessed suffix of the output is Kahn's FIFO queue.
     let mut order = Vec::with_capacity(g.len());
-    while let Some(u) = ready.pop_front() {
-        order.push(u);
+    order.extend(g.vertices().filter(|v| remaining[v.index()] == 0));
+    let mut head = 0;
+    while head < order.len() {
+        let u = order[head];
+        head += 1;
         for (v, _) in g.outgoing(u).expect("vertex from graph") {
-            d[v.index()] -= 1;
-            if d[v.index()] == 0 {
-                ready.push_back(v)
+            remaining[v.index()] -= 1;
+            if remaining[v.index()] == 0 {
+                order.push(v)
             }
         }
     }
@@ -67,6 +72,7 @@ pub fn topological(g: &(impl Vertices + Outgoing)) -> Result<Vec<VertexId>, Cycl
         Err(Cycle)
     }
 }
+
 /// Includes loops and disconnected cycles. O(V + E) time and O(V) space.
 pub fn has_cycle(g: &(impl Vertices + Outgoing)) -> bool {
     topological(g).is_err()

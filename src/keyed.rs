@@ -12,6 +12,7 @@ pub enum KeyError {
     Missing,
 }
 
+/// Unique external keys. Duplicate insertion leaves the graph unchanged.
 pub struct KeyedGraph<K, G> {
     keys: HashMap<K, VertexId>,
     graph: G,
@@ -26,13 +27,16 @@ impl<K, G: Default> Default for KeyedGraph<K, G> {
     }
 }
 
-impl<K: Eq + Hash, G> KeyedGraph<K, G> {
+impl<K, G> KeyedGraph<K, G> {
     pub fn graph(&self) -> &G {
         &self.graph
     }
     pub fn into_inner(self) -> G {
         self.graph
     }
+}
+
+impl<K: Eq + Hash, G> KeyedGraph<K, G> {
     pub fn resolve<Q: Hash + Eq + ?Sized>(&self, key: &Q) -> Result<VertexId, KeyError>
     where
         K: std::borrow::Borrow<Q>,
@@ -48,6 +52,9 @@ impl<K: Eq + Hash, G: Grow> KeyedGraph<K, G> {
             Entry::Vacant(slot) => Ok(*slot.insert(self.graph.add_vertex(value))),
         }
     }
+}
+
+impl<K, G: Grow> KeyedGraph<K, G> {
     pub fn add_edge(&mut self, a: VertexId, b: VertexId, e: G::Edge) -> Result<(), Invalid> {
         self.graph.add_edge(a, b, e)
     }

@@ -6,7 +6,7 @@ fn id(i: usize) -> VertexId {
 fn check<G: Vertices + Outgoing + Data<Value = u64>>(
     g: &G,
     edges: &[(usize, usize)],
-) -> (Vec<VertexId>, Vec<VertexId>, Result<Plan, PlanError>) {
+) -> (Vec<VertexId>, Vec<VertexId>, Result<u64, PlanError>) {
     let p = critical_path(g, |&v| v);
     if let Ok(plan) = &p {
         let mut sorted = plan.order.clone();
@@ -24,7 +24,11 @@ fn check<G: Vertices + Outgoing + Data<Value = u64>>(
                 .sum::<u64>()
         );
     }
-    (bfs(g, id(0)).unwrap(), dfs(g, id(0)).unwrap(), p)
+    (
+        bfs(g, id(0)).unwrap(),
+        dfs(g, id(0)).unwrap(),
+        p.map(|plan| plan.makespan),
+    )
 }
 
 proptest! {

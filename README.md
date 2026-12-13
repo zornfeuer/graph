@@ -80,3 +80,14 @@ cargo run --release --example memory > results/memory.csv
 ```
 
 [Тесты](tests/) включают цепочку из 50 000 вершин и proptest для сравнения обоих списков и обоих способов получения CSR. [Методика и результаты](BENCHMARKS.md) описывают границы эксперимента.
+
+## Этап 2
+
+- [Архитектура и инварианты](docs/architecture.md)
+- [Ревью исходной реализации и принятые решения](docs/review.md)
+- [Исследование локальности, машинного кода и памяти](docs/study.md)
+- [Выборки и интервалы Criterion](results/stage2/)
+
+Публичные пути сохранены. CLI находится в [src/bin/graph](src/bin/graph/). Для сборки одной библиотеки без зависимостей CLI используйте `cargo build --lib --no-default-features`. По умолчанию доступна прежняя команда `cargo run -- examples/tasks.json csr plan`.
+
+Для быстрого исследования используйте `cargo bench --bench study`. Для двух длительных повторов выбранных операций запустите `sh scripts/repeat.sh`. Обычная команда `cargo bench` запускает также исходную матрицу layouts. Порядок экспорта и построения графиков указан в [отчёте](docs/study.md).

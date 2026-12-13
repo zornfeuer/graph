@@ -21,7 +21,7 @@ impl<V, E> Embedded<V, E> {
     pub(super) fn edge_count(&self) -> usize {
         self.nodes.iter().map(|node| node.row.len()).sum()
     }
-    pub(super) fn into_rows(self) -> impl Iterator<Item = (V, Row<E>)> {
+    pub(super) fn into_rows(self) -> impl ExactSizeIterator<Item = (V, Row<E>)> {
         self.nodes.into_iter().map(|node| (node.value, node.row))
     }
 }

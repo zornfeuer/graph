@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380"><rect width="800" height="380" fill="white"/>
+<text x="32" y="32" text-anchor="start" fill="#162943" font-family="Arial,sans-serif" font-size="20">Сортировка · мкс, логарифмическая шкала</text>
+<text x="420" y="365" text-anchor="middle" fill="#162943" font-family="Arial,sans-serif" font-size="14">Число вершин при 256 байтах на вершину</text>
+<text x="67" y="304.0" text-anchor="end" fill="#162943" font-family="Arial,sans-serif" font-size="14">0.5</text>
+<path d="M76 299.0 H758" stroke="#d6dfe9"/>
+<text x="67" y="289.2320655403161" text-anchor="end" fill="#162943" font-family="Arial,sans-serif" font-size="14">1</text>
+<path d="M76 284.2320655403161 H758" stroke="#d6dfe9"/>
+<text x="67" y="254.94198361492096" text-anchor="end" fill="#162943" font-family="Arial,sans-serif" font-size="14">5</text>
+<path d="M76 249.94198361492096 H758" stroke="#d6dfe9"/>
+<text x="67" y="240.1740491552371" text-anchor="end" fill="#162943" font-family="Arial,sans-serif" font-size="14">10</text>
+<path d="M76 235.1740491552371 H758" stroke="#d6dfe9"/>
+<text x="67" y="205.88396722984191" text-anchor="end" fill="#162943" font-family="Arial,sans-serif" font-size="14">50</text>
+<path d="M76 200.88396722984191 H758" stroke="#d6dfe9"/>
+<text x="67" y="191.11603277015806" text-anchor="end" fill="#162943" font-family="Arial,sans-serif" font-size="14">100</text>
+<path d="M76 186.11603277015806 H758" stroke="#d6dfe9"/>
+<text x="67" y="156.8259508447629" text-anchor="end" fill="#162943" font-family="Arial,sans-serif" font-size="14">500</text>
+<path d="M76 151.8259508447629 H758" stroke="#d6dfe9"/>
+<text x="67" y="142.05801638507901" text-anchor="end" fill="#162943" font-family="Arial,sans-serif" font-size="14">1000</text>
+<path d="M76 137.05801638507901 H758" stroke="#d6dfe9"/>
+<text x="67" y="107.76793445968386" text-anchor="end" fill="#162943" font-family="Arial,sans-serif" font-size="14">5000</text>
+<path d="M76 102.76793445968386 H758" stroke="#d6dfe9"/>
+<text x="67" y="93.0" text-anchor="end" fill="#162943" font-family="Arial,sans-serif" font-size="14">10000</text>
+<path d="M76 88.0 H758" stroke="#d6dfe9"/>
+<text x="84.0" y="325" text-anchor="middle" fill="#162943" font-family="Arial,sans-serif" font-size="14">256</text>
+<text x="250.0" y="325" text-anchor="middle" fill="#162943" font-family="Arial,sans-serif" font-size="14">2048</text>
+<text x="416.0" y="325" text-anchor="middle" fill="#162943" font-family="Arial,sans-serif" font-size="14">8192</text>
+<text x="582.0" y="325" text-anchor="middle" fill="#162943" font-family="Arial,sans-serif" font-size="14">32768</text>
+<text x="748.0" y="325" text-anchor="middle" fill="#162943" font-family="Arial,sans-serif" font-size="14">131072</text>
+<text x="85" y="63" text-anchor="start" fill="#2855a2" font-family="Arial,sans-serif" font-size="16">Embedded</text>
+<polyline points="84.0,282.2 250.0,235.6 416.0,200.7 582.0,146.7 748.0,108.3" stroke="#2855a2" stroke-width="2.6" fill="none"/>
+<circle cx="84.0" cy="282.1750434976685" r="4" fill="#2855a2"><title>1.101</title></circle>
+<circle cx="250.0" cy="235.57169345667546" r="4" fill="#2855a2"><title>9.815</title></circle>
+<circle cx="416.0" cy="200.74277617479197" r="4" fill="#2855a2"><title>50.332</title></circle>
+<circle cx="582.0" cy="146.701152736172" r="4" fill="#2855a2"><title>635.966</title></circle>
+<circle cx="748.0" cy="108.33953065540803" r="4" fill="#2855a2"><title>3849.448</title></circle>
+<text x="245" y="63" text-anchor="start" fill="#087766" font-family="Arial,sans-serif" font-size="16">Separate</text>
+<polyline points="84.0,283.2 250.0,236.5 416.0,206.3 582.0,152.9 748.0,114.5" stroke="#087766" stroke-width="2.6" fill="none"/>
+<circle cx="84.0" cy="283.18460358802645" r="4" fill="#087766"><title>1.050</title></circle>
+<circle cx="250.0" cy="236.4599161564639" r="4" fill="#087766"><title>9.414</title></circle>
+<circle cx="416.0" cy="206.2586162594007" r="4" fill="#087766"><title>38.852</title></circle>
+<circle cx="582.0" cy="152.90966355974643" r="4" fill="#087766"><title>475.203</title></circle>
+<circle cx="748.0" cy="114.51229860162343" r="4" fill="#087766"><title>2881.194</title></circle></svg>

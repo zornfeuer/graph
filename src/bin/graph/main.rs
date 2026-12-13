@@ -1,46 +1,21 @@
 #![forbid(unsafe_code)]
 
 use graph::{algorithms::topological, schedule::*, *};
-use serde::{Deserialize, Serialize};
+mod input;
+use input::{build, generate};
 use std::{env, error::Error, fs};
 
 type Result<T> = std::result::Result<T, Box<dyn Error>>;
 
-#[derive(Serialize, Deserialize)]
-#[serde(deny_unknown_fields)]
-struct Input {
-    tasks: Vec<Record>,
-    #[serde(default)]
-    dependencies: Vec<[String; 2]>,
-}
-
-#[derive(Serialize, Deserialize)]
-#[serde(deny_unknown_fields)]
-struct Record {
-    key: String,
-    name: String,
-    duration: u64,
-}
-
-fn build<G: Default + Grow<Value = Task, Edge = ()>>(input: Input) -> Result<G> {
-    let mut g = KeyedGraph::<String, G>::default();
-    for Record {
-        key,
-        name,
-        duration,
-    } in input.tasks
-    {
-        g.insert(key, Task { name, duration })?;
-    }
-    for [a, b] in input.dependencies {
-        g.add_edge(g.resolve(&a)?, g.resolve(&b)?, ())?
-    }
-    Ok(g.into_inner())
-}
-
 fn show<G: Vertices + Outgoing + Data<Value = Task>>(g: G, mode: &str) -> Result<()> {
     let s = Scheduler::from_graph(g);
-    let label = |v: VertexId| format!("#{} {}", v.index(), s.graph().get(v).unwrap().name);
+    let label = |v: VertexId| {
+        format!(
+            "#{} {}",
+            v.index(),
+            s.graph().get(v).expect("task from plan").name
+        )
+    };
     let path = |vs: Vec<VertexId>| vs.into_iter().map(label).collect::<Vec<_>>().join(" → ");
 
     match mode {
@@ -58,7 +33,10 @@ fn show<G: Vertices + Outgoing + Data<Value = Task>>(g: G, mode: &str) -> Result
             println!("Минимум {}", p.makespan)
         }
         _ => {
-            let jobs = s.limited(mode.parse()?)?;
+            let jobs = s.limited(
+                mode.parse()
+                    .map_err(|_| "expected order, critical, plan or a positive worker count")?,
+            )?;
             let total = jobs.iter().map(|j| j.time.finish).max().unwrap_or(0);
             for j in jobs {
                 println!(
@@ -75,23 +53,22 @@ fn show<G: Vertices + Outgoing + Data<Value = Task>>(g: G, mode: &str) -> Result
     Ok(())
 }
 
-fn main() -> Result<()> {
+fn main() -> std::process::ExitCode {
+    match run() {
+        Ok(()) => std::process::ExitCode::SUCCESS,
+        Err(error) => {
+            eprintln!("graph: {error}");
+            std::process::ExitCode::FAILURE
+        }
+    }
+}
+
+fn run() -> Result<()> {
     let args: Vec<_> = env::args().skip(1).collect();
     match args.as_slice() {
         [cmd, n] if cmd == "generate" => {
             let n: usize = n.parse()?;
-            let input = Input {
-                tasks: (0..n)
-                    .map(|i| Record {
-                        key: i.to_string(),
-                        name: format!("Task {i}"),
-                        duration: (i % 7 + 1) as u64,
-                    })
-                    .collect(),
-                dependencies: (1..n)
-                    .map(|i| [((i - 1) / 2).to_string(), i.to_string()])
-                    .collect(),
-            };
+            let input = generate(n);
             println!("{}", serde_json::to_string_pretty(&input)?);
             Ok(())
         }

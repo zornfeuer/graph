@@ -45,3 +45,17 @@ fn freezing_preserves_payloads_and_row_order() {
     check_conversion(Embedded::default());
     check_conversion(Separate::default());
 }
+
+#[test]
+fn empty_csr_has_no_valid_row() {
+    for g in [
+        Csr::from(Embedded::<(), ()>::default()),
+        Csr::from(Separate::default()),
+    ] {
+        assert!(g.is_empty());
+        assert_eq!(g.vertices().count(), 0);
+        for index in [0, usize::MAX] {
+            assert!(g.outgoing(VertexId::from_index(index)).is_err());
+        }
+    }
+}
