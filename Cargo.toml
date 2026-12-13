@@ -18,14 +18,18 @@ path = "src/bin/graph/main.rs"
 required-features = ["cli"]
 
 [dev-dependencies]
-criterion={version="0.8",default-features=false,features=["cargo_bench_support"]}
-proptest="1"
-dhat="0.3"
+criterion = { version = "0.8", default-features = false, features = ["cargo_bench_support"] }
+proptest = "1"
+dhat = "0.3"
 
 [[bench]]
-name="layouts"
-harness=false
+name = "layouts"
+harness = false
 
 [[bench]]
 name = "study"
 harness = false
+
+[[example]]
+name = "counter_workload"
+required-features = ["cli"]

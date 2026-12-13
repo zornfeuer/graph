@@ -1,1 +1,10 @@
-/target
+/target/
+.jj/
+.DS_Store
+__pycache__/
+*.py[cod]
+*.trace/
+*.trace
+counters-*.zip
+smoke-*.zip
+dhat-heap.json

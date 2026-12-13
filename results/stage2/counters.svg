@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 396">
+<rect width="860" height="396" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#192d46" font-size="15">
+<text x="24" y="34" font-size="20">Apple M5 · CPU Bottlenecks · доля пропускной способности</text>
+<rect x="26" y="57" width="13" height="13" fill="#137567"/>
+<text x="47" y="69">Useful</text>
+<rect x="226" y="57" width="13" height="13" fill="#ba4d21"/>
+<text x="247" y="69">Processing</text>
+<rect x="426" y="57" width="13" height="13" fill="#36589a"/>
+<text x="447" y="69">Delivery</text>
+<rect x="626" y="57" width="13" height="13" fill="#9272a5"/>
+<text x="647" y="69">Discarded</text>
+<text x="24" y="115">topo · 8 Б · Embedded</text>
+<rect x="245" y="94" width="280.4919" height="31" fill="#137567"><title>47.541%</title></rect>
+<text x="385.24595" y="115" text-anchor="middle" fill="white">47.5%</text>
+<rect x="525.4919" y="94" width="85.6739" height="31" fill="#ba4d21"><title>14.521%</title></rect>
+<text x="568.32885" y="115" text-anchor="middle" fill="white">14.5%</text>
+<rect x="611.1658" y="94" width="217.26160000000002" height="31" fill="#36589a"><title>36.824%</title></rect>
+<text x="719.7966" y="115" text-anchor="middle" fill="white">36.8%</text>
+<rect x="828.4274" y="94" width="6.5667" height="31" fill="#9272a5"><title>1.113%</title></rect>
+<text x="24" y="159">topo · 8 Б · Separate</text>
+<rect x="245" y="138" width="287.7312" height="31" fill="#137567"><title>48.768%</title></rect>
+<text x="388.8656" y="159" text-anchor="middle" fill="white">48.8%</text>
+<rect x="532.7312" y="138" width="67.5609" height="31" fill="#ba4d21"><title>11.451%</title></rect>
+<text x="566.5116499999999" y="159" text-anchor="middle" fill="white">11.5%</text>
+<rect x="600.2920999999999" y="138" width="228.53650000000002" height="31" fill="#36589a"><title>38.735%</title></rect>
+<text x="714.5603499999999" y="159" text-anchor="middle" fill="white">38.7%</text>
+<rect x="828.8285999999999" y="138" width="6.1714" height="31" fill="#9272a5"><title>1.046%</title></rect>
+<text x="24" y="217">topo · 256 Б · Embedded</text>
+<rect x="245" y="196" width="253.1867" height="31" fill="#137567"><title>42.913%</title></rect>
+<text x="371.59335" y="217" text-anchor="middle" fill="white">42.9%</text>
+<rect x="498.1867" y="196" width="169.31820000000002" height="31" fill="#ba4d21"><title>28.698%</title></rect>
+<text x="582.8457999999999" y="217" text-anchor="middle" fill="white">28.7%</text>
+<rect x="667.5049" y="196" width="157.2468" height="31" fill="#36589a"><title>26.652%</title></rect>
+<text x="746.1283000000001" y="217" text-anchor="middle" fill="white">26.7%</text>
+<rect x="824.7517" y="196" width="10.2483" height="31" fill="#9272a5"><title>1.737%</title></rect>
+<text x="24" y="261">topo · 256 Б · Separate</text>
+<rect x="245" y="240" width="289.7667" height="31" fill="#137567"><title>49.113%</title></rect>
+<text x="389.88335" y="261" text-anchor="middle" fill="white">49.1%</text>
+<rect x="534.7667" y="240" width="70.0094" height="31" fill="#ba4d21"><title>11.866%</title></rect>
+<text x="569.7714" y="261" text-anchor="middle" fill="white">11.9%</text>
+<rect x="604.7761" y="240" width="224.2177" height="31" fill="#36589a"><title>38.003%</title></rect>
+<text x="716.88495" y="261" text-anchor="middle" fill="white">38.0%</text>
+<rect x="828.9938000000001" y="240" width="6.006200000000001" height="31" fill="#9272a5"><title>1.018%</title></rect>
+<text x="24" y="319">mixed · 256 Б · Embedded</text>
+<rect x="245" y="298" width="218.31180000000003" height="31" fill="#137567"><title>37.002%</title></rect>
+<text x="354.15590000000003" y="319" text-anchor="middle" fill="white">37.0%</text>
+<rect x="463.31180000000006" y="298" width="149.20510000000002" height="31" fill="#ba4d21"><title>25.289%</title></rect>
+<text x="537.91435" y="319" text-anchor="middle" fill="white">25.3%</text>
+<rect x="612.5169000000001" y="298" width="219.0729" height="31" fill="#36589a"><title>37.131%</title></rect>
+<text x="722.0533500000001" y="319" text-anchor="middle" fill="white">37.1%</text>
+<rect x="831.5898000000001" y="298" width="3.4102" height="31" fill="#9272a5"><title>0.578%</title></rect>
+<text x="24" y="363">mixed · 256 Б · Separate</text>
+<rect x="245" y="342" width="226.3122" height="31" fill="#137567"><title>38.358%</title></rect>
+<text x="358.1561" y="363" text-anchor="middle" fill="white">38.4%</text>
+<rect x="471.31219999999996" y="342" width="156.24970000000002" height="31" fill="#ba4d21"><title>26.483%</title></rect>
+<text x="549.43705" y="363" text-anchor="middle" fill="white">26.5%</text>
+<rect x="627.5618999999999" y="342" width="205.85100000000003" height="31" fill="#36589a"><title>34.89%</title></rect>
+<text x="730.4874" y="363" text-anchor="middle" fill="white">34.9%</text>
+<rect x="833.4128999999999" y="342" width="1.5812000000000002" height="31" fill="#9272a5"><title>0.268%</title></rect>
+</g></svg>
