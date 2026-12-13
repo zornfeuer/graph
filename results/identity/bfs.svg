@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500">
+<rect width="920" height="500" fill="white"/>
+<text x="24" y="31" text-anchor="start" font-family="Arial,sans-serif" font-size="21" fill="#182c46">BFS · один и тот же граф, разные способы доступа</text>
+<text x="24" y="57" text-anchor="start" font-family="Arial,sans-serif" font-size="14" fill="#182c46">Мкс на обход · логарифмическая шкала · Keyed разрешает старт один раз</text>
+<text x="24" y="87" text-anchor="start" font-family="Arial,sans-serif" font-size="15" fill="#586174">●  Indexed</text>
+<text x="199" y="87" text-anchor="start" font-family="Arial,sans-serif" font-size="15" fill="#087467">●  Keyed</text>
+<text x="374" y="87" text-anchor="start" font-family="Arial,sans-serif" font-size="15" fill="#aa3b68">●  Keyed на строку</text>
+<text x="549" y="87" text-anchor="start" font-family="Arial,sans-serif" font-size="15" fill="#2457a5">●  HashMap</text>
+<text x="724" y="87" text-anchor="start" font-family="Arial,sans-serif" font-size="15" fill="#a4460a">●  BTreeMap</text>
+<path d="M185.0 105 V456" stroke="#d4dfe8"/>
+<text x="185.0" y="481" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#182c46">10</text>
+<path d="M272.65209383403453 105 V456" stroke="#d4dfe8"/>
+<text x="272.65209383403453" y="481" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#182c46">20</text>
+<path d="M388.5218592489482 105 V456" stroke="#d4dfe8"/>
+<text x="388.5218592489482" y="481" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#182c46">50</text>
+<path d="M476.1739530829828 105 V456" stroke="#d4dfe8"/>
+<text x="476.1739530829828" y="481" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#182c46">100</text>
+<path d="M563.8260469170173 105 V456" stroke="#d4dfe8"/>
+<text x="563.8260469170173" y="481" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#182c46">200</text>
+<path d="M679.6958123319309 105 V456" stroke="#d4dfe8"/>
+<text x="679.6958123319309" y="481" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#182c46">500</text>
+<path d="M767.3479061659656 105 V456" stroke="#d4dfe8"/>
+<text x="767.3479061659656" y="481" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#182c46">1000</text>
+<path d="M855.0 105 V456" stroke="#d4dfe8"/>
+<text x="855.0" y="481" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#182c46">2000</text>
+<text x="22" y="137" text-anchor="start" font-family="Arial,sans-serif" font-size="14" fill="#182c46">Плотный u64</text>
+<path d="M205.63398820827703 112.0 H206.7973414813429" stroke="#586174" stroke-width="2"/>
+<circle cx="205.9845322438061" cy="112.0" r="4" fill="#586174"><title>Indexed 11.805 [11.772, 11.881]</title></circle>
+<path d="M205.36128454925688 122.0 H206.5878405663551" stroke="#087467" stroke-width="2"/>
+<circle cx="205.59588461659249" cy="122.0" r="4" fill="#087467"><title>Keyed 11.769 [11.747, 11.862]</title></circle>
+<path d="M363.76839257173265 132.0 H367.57462519548017" stroke="#aa3b68" stroke-width="2"/>
+<circle cx="365.88989346353424" cy="132.0" r="4" fill="#aa3b68"><title>Keyed на строку 41.806 [41.111, 42.367]</title></circle>
+<path d="M616.2685330142767 142.0 H618.7136513650353" stroke="#2457a5" stroke-width="2"/>
+<circle cx="616.5806927272175" cy="142.0" r="4" fill="#2457a5"><title>HashMap 303.535 [302.787, 308.698]</title></circle>
+<path d="M673.491434835619 152.0 H683.6454242057318" stroke="#a4460a" stroke-width="2"/>
+<circle cx="676.4074520718316" cy="152.0" r="4" fill="#a4460a"><title>BTreeMap 487.166 [476.060, 515.863]</title></circle>
+<text x="22" y="196" text-anchor="start" font-family="Arial,sans-serif" font-size="14" fill="#182c46">Разреженный u64</text>
+<path d="M205.63398820827703 171.0 H206.7973414813429" stroke="#586174" stroke-width="2"/>
+<circle cx="205.9845322438061" cy="171.0" r="4" fill="#586174"><title>Indexed 11.805 [11.772, 11.881]</title></circle>
+<path d="M205.24452029664363 181.0 H224.6578462291488" stroke="#087467" stroke-width="2"/>
+<circle cx="216.26136929891166" cy="181.0" r="4" fill="#087467"><title>Keyed 12.805 [11.736, 13.684]</title></circle>
+<path d="M362.4863854212074 191.0 H363.95892950368705" stroke="#aa3b68" stroke-width="2"/>
+<circle cx="363.3475101203911" cy="191.0" r="4" fill="#aa3b68"><title>Keyed на строку 40.974 [40.696, 41.173]</title></circle>
+<path d="M615.7755990542701 201.0 H616.7940919108212" stroke="#2457a5" stroke-width="2"/>
+<circle cx="616.3375001336588" cy="201.0" r="4" fill="#2457a5"><title>HashMap 302.952 [301.609, 304.048]</title></circle>
+<path d="M670.9809195173507 211.0 H678.1786421505681" stroke="#a4460a" stroke-width="2"/>
+<circle cx="672.8240007412614" cy="211.0" r="4" fill="#a4460a"><title>BTreeMap 473.554 [466.702, 494.037]</title></circle>
+<text x="22" y="255" text-anchor="start" font-family="Arial,sans-serif" font-size="14" fill="#182c46">String · 8 Б</text>
+<path d="M205.63398820827703 230.0 H206.7973414813429" stroke="#586174" stroke-width="2"/>
+<circle cx="205.9845322438061" cy="230.0" r="4" fill="#586174"><title>Indexed 11.805 [11.772, 11.881]</title></circle>
+<path d="M205.9431184635319 240.0 H207.28340065428017" stroke="#087467" stroke-width="2"/>
+<circle cx="206.400895760739" cy="240.0" r="4" fill="#087467"><title>Keyed 11.844 [11.801, 11.927]</title></circle>
+<path d="M473.69830299030207 250.0 H479.50376219814785" stroke="#aa3b68" stroke-width="2"/>
+<circle cx="477.010815806798" cy="250.0" r="4" fill="#aa3b68"><title>Keyed на строку 100.664 [98.061, 102.668]</title></circle>
+<path d="M638.6125152398733 260.0 H640.658915935878" stroke="#2457a5" stroke-width="2"/>
+<circle cx="639.1085112233145" cy="260.0" r="4" fill="#2457a5"><title>HashMap 362.725 [361.306, 367.200]</title></circle>
+<path d="M769.2617159069886 270.0 H771.4030128646941" stroke="#a4460a" stroke-width="2"/>
+<circle cx="770.3484851549935" cy="270.0" r="4" fill="#a4460a"><title>BTreeMap 1024.012 [1015.249, 1032.587]</title></circle>
+<text x="22" y="314" text-anchor="start" font-family="Arial,sans-serif" font-size="14" fill="#182c46">String · 128 Б</text>
+<path d="M205.63398820827703 289.0 H206.7973414813429" stroke="#586174" stroke-width="2"/>
+<circle cx="205.9845322438061" cy="289.0" r="4" fill="#586174"><title>Indexed 11.805 [11.772, 11.881]</title></circle>
+<path d="M205.74540134233862 299.0 H207.73482336429535" stroke="#087467" stroke-width="2"/>
+<circle cx="207.00313947116368" cy="299.0" r="4" fill="#087467"><title>Keyed 11.901 [11.783, 11.970]</title></circle>
+<path d="M580.5458153645097 309.0 H584.4820831355268" stroke="#aa3b68" stroke-width="2"/>
+<circle cx="583.1853659143808" cy="309.0" r="4" fill="#aa3b68"><title>Keyed на строку 233.087 [228.272, 235.489]</title></circle>
+<path d="M750.488208814401 319.0 H753.2677758539913" stroke="#2457a5" stroke-width="2"/>
+<circle cx="752.3866547530047" cy="319.0" r="4" fill="#2457a5"><title>HashMap 888.418 [875.180, 894.630]</title></circle>
+<path d="M848.9275473094665 329.0 H850.2134222836829" stroke="#a4460a" stroke-width="2"/>
+<circle cx="849.6174319371087" cy="329.0" r="4" fill="#a4460a"><title>BTreeMap 1916.656 [1906.228, 1925.711]</title></circle>
+<text x="22" y="373" text-anchor="start" font-family="Arial,sans-serif" font-size="14" fill="#182c46">Arc&lt;str&gt; · 128 Б</text>
+<path d="M205.63398820827703 348.0 H206.7973414813429" stroke="#586174" stroke-width="2"/>
+<circle cx="205.9845322438061" cy="348.0" r="4" fill="#586174"><title>Indexed 11.805 [11.772, 11.881]</title></circle>
+<path d="M205.8145178852117 358.0 H207.32758747001418" stroke="#087467" stroke-width="2"/>
+<circle cx="206.7680535230284" cy="358.0" r="4" fill="#087467"><title>Keyed 11.878 [11.789, 11.931]</title></circle>
+<path d="M581.7676412291337 368.0 H585.9461065837414" stroke="#aa3b68" stroke-width="2"/>
+<circle cx="583.6180570234751" cy="368.0" r="4" fill="#aa3b68"><title>Keyed на строку 233.885 [230.488, 238.231]</title></circle>
+<path d="M738.04628690367 378.0 H738.7473115112572" stroke="#2457a5" stroke-width="2"/>
+<circle cx="738.4129469145871" cy="378.0" r="4" fill="#2457a5"><title>HashMap 795.475 [793.172, 797.581]</title></circle>
+<path d="M840.8889339948215 388.0 H843.3362576156152" stroke="#a4460a" stroke-width="2"/>
+<circle cx="841.6663813526229" cy="388.0" r="4" fill="#a4460a"><title>BTreeMap 1799.854 [1788.823, 1823.780]</title></circle>
+<text x="22" y="432" text-anchor="start" font-family="Arial,sans-serif" font-size="14" fill="#182c46">4 × u64</text>
+<path d="M205.63398820827703 407.0 H206.7973414813429" stroke="#586174" stroke-width="2"/>
+<circle cx="205.9845322438061" cy="407.0" r="4" fill="#586174"><title>Indexed 11.805 [11.772, 11.881]</title></circle>
+<path d="M205.53374699829257 417.0 H206.83142976647304" stroke="#087467" stroke-width="2"/>
+<circle cx="205.84618948837033" cy="417.0" r="4" fill="#087467"><title>Keyed 11.792 [11.763, 11.884]</title></circle>
+<path d="M489.54305344489484 427.0 H507.22421433904714" stroke="#aa3b68" stroke-width="2"/>
+<circle cx="493.191049591485" cy="427.0" r="4" fill="#aa3b68"><title>Keyed на строку 114.404 [111.151, 127.832]</title></circle>
+<path d="M667.3820771472713 437.0 H722.2753998262504" stroke="#2457a5" stroke-width="2"/>
+<circle cx="669.021411276657" cy="437.0" r="4" fill="#2457a5"><title>HashMap 459.526 [453.607, 700.171]</title></circle>
+<path d="M683.7914066139501 447.0 H696.2115925390416" stroke="#a4460a" stroke-width="2"/>
+<circle cx="686.8815927297895" cy="447.0" r="4" fill="#a4460a"><title>BTreeMap 529.235 [516.459, 569.759]</title></circle>
+</svg>

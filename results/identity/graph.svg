@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500">
+<rect width="920" height="500" fill="white"/>
+<text x="24" y="31" text-anchor="start" font-family="Arial,sans-serif" font-size="21" fill="#182c46">Память построенного графа</text>
+<text x="24" y="57" text-anchor="start" font-family="Arial,sans-serif" font-size="14" fill="#182c46">МиБ · 4096 вершин и 12 285 дуг · без рабочих массивов обхода</text>
+<text x="24" y="87" text-anchor="start" font-family="Arial,sans-serif" font-size="15" fill="#586174">●  Indexed</text>
+<text x="199" y="87" text-anchor="start" font-family="Arial,sans-serif" font-size="15" fill="#087467">●  Keyed</text>
+<text x="374" y="87" text-anchor="start" font-family="Arial,sans-serif" font-size="15" fill="#2457a5">●  HashMap</text>
+<text x="549" y="87" text-anchor="start" font-family="Arial,sans-serif" font-size="15" fill="#a4460a">●  BTreeMap</text>
+<path d="M185.0 105 V456" stroke="#d4dfe8"/>
+<text x="185.0" y="481" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#182c46">0</text>
+<path d="M289.1666666666667 105 V456" stroke="#d4dfe8"/>
+<text x="289.1666666666667" y="481" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#182c46">0.5</text>
+<path d="M393.33333333333337 105 V456" stroke="#d4dfe8"/>
+<text x="393.33333333333337" y="481" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#182c46">1</text>
+<path d="M497.5 105 V456" stroke="#d4dfe8"/>
+<text x="497.5" y="481" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#182c46">1.5</text>
+<path d="M601.6666666666667 105 V456" stroke="#d4dfe8"/>
+<text x="601.6666666666667" y="481" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#182c46">2</text>
+<path d="M705.8333333333334 105 V456" stroke="#d4dfe8"/>
+<text x="705.8333333333334" y="481" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#182c46">2.5</text>
+<path d="M810.0 105 V456" stroke="#d4dfe8"/>
+<text x="810.0" y="481" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#182c46">3</text>
+<text x="22" y="137" text-anchor="start" font-family="Arial,sans-serif" font-size="14" fill="#182c46">Плотный u64</text>
+<rect x="185" y="113.0" width="56.57196044921875" height="8" fill="#586174"/>
+<text x="247.57196044921875" y="121.0" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#586174">0.27</text>
+<rect x="185" y="123.0" width="84.2428207397461" height="8" fill="#087467"/>
+<text x="275.2428207397461" y="131.0" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#087467">0.40</text>
+<rect x="185" y="133.0" width="97.26365407307941" height="8" fill="#2457a5"/>
+<text x="288.2636540730794" y="141.0" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#2457a5">0.47</text>
+<rect x="185" y="143.0" width="94.05930836995441" height="8" fill="#a4460a"/>
+<text x="285.0593083699544" y="151.0" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#a4460a">0.45</text>
+<text x="22" y="196" text-anchor="start" font-family="Arial,sans-serif" font-size="14" fill="#182c46">Разреженный u64</text>
+<rect x="185" y="172.0" width="56.57196044921875" height="8" fill="#586174"/>
+<text x="247.57196044921875" y="180.0" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#586174">0.27</text>
+<rect x="185" y="182.0" width="84.2428207397461" height="8" fill="#087467"/>
+<text x="275.2428207397461" y="190.0" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#087467">0.40</text>
+<rect x="185" y="192.0" width="97.26365407307941" height="8" fill="#2457a5"/>
+<text x="288.2636540730794" y="200.0" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#2457a5">0.47</text>
+<rect x="185" y="202.0" width="81.16086324055988" height="8" fill="#a4460a"/>
+<text x="272.1608632405599" y="210.0" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#a4460a">0.39</text>
+<text x="22" y="255" text-anchor="start" font-family="Arial,sans-serif" font-size="14" fill="#182c46">String · 8 Б</text>
+<rect x="185" y="231.0" width="56.57196044921875" height="8" fill="#586174"/>
+<text x="247.57196044921875" y="239.0" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#586174">0.27</text>
+<rect x="185" y="241.0" width="116.79490407307941" height="8" fill="#087467"/>
+<text x="307.7949040730794" y="249.0" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#087467">0.56</text>
+<rect x="185" y="251.0" width="210.40280659993493" height="8" fill="#2457a5"/>
+<text x="401.40280659993493" y="259.0" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#2457a5">1.01</text>
+<rect x="185" y="261.0" width="204.97004191080725" height="8" fill="#a4460a"/>
+<text x="395.97004191080725" y="269.0" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#a4460a">0.98</text>
+<text x="22" y="314" text-anchor="start" font-family="Arial,sans-serif" font-size="14" fill="#182c46">String · 128 Б</text>
+<rect x="185" y="290.0" width="56.57196044921875" height="8" fill="#586174"/>
+<text x="247.57196044921875" y="298.0" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#586174">0.27</text>
+<rect x="185" y="300.0" width="214.45115407307946" height="8" fill="#087467"/>
+<text x="405.45115407307946" y="308.0" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#087467">1.03</text>
+<rect x="185" y="310.0" width="600.9562810262045" height="8" fill="#2457a5"/>
+<text x="791.9562810262045" y="318.0" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#2457a5">2.88</text>
+<rect x="185" y="320.0" width="595.5235163370768" height="8" fill="#a4460a"/>
+<text x="786.5235163370768" y="328.0" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#a4460a">2.86</text>
+<text x="22" y="373" text-anchor="start" font-family="Arial,sans-serif" font-size="14" fill="#182c46">Arc&lt;str&gt; · 128 Б</text>
+<rect x="185" y="349.0" width="56.57196044921875" height="8" fill="#586174"/>
+<text x="247.57196044921875" y="357.0" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#586174">0.27</text>
+<rect x="185" y="359.0" width="214.45115407307946" height="8" fill="#087467"/>
+<text x="405.45115407307946" y="367.0" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#087467">1.03</text>
+<rect x="185" y="369.0" width="258.00228118896484" height="8" fill="#2457a5"/>
+<text x="449.00228118896484" y="377.0" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#2457a5">1.24</text>
+<rect x="185" y="379.0" width="253.6837259928385" height="8" fill="#a4460a"/>
+<text x="444.6837259928385" y="387.0" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#a4460a">1.22</text>
+<text x="22" y="432" text-anchor="start" font-family="Arial,sans-serif" font-size="14" fill="#182c46">4 × u64</text>
+<rect x="185" y="408.0" width="56.57196044921875" height="8" fill="#586174"/>
+<text x="247.57196044921875" y="416.0" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#586174">0.27</text>
+<rect x="185" y="418.0" width="123.3053207397461" height="8" fill="#087467"/>
+<text x="314.3053207397461" y="426.0" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#087467">0.59</text>
+<rect x="185" y="428.0" width="227.91703542073571" height="8" fill="#2457a5"/>
+<text x="418.9170354207357" y="436.0" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#2457a5">1.09</text>
+<rect x="185" y="438.0" width="201.39058430989587" height="8" fill="#a4460a"/>
+<text x="392.39058430989587" y="446.0" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#a4460a">0.97</text>
+</svg>
