@@ -1,0 +1,9 @@
+{
+  "tasks": [
+    {"key":"A","name":"Сборка","duration":4},
+    {"key":"B","name":"Подготовка стенда","duration":6},
+    {"key":"C","name":"Тесты","duration":3},
+    {"key":"D","name":"Публикация","duration":1}
+  ],
+  "dependencies":[["A","C"],["B","C"],["C","D"]]
+}
