@@ -26,16 +26,16 @@ def capture(*args):
     return command(args, stdout=subprocess.PIPE, stderr=subprocess.PIPE).stdout.strip()
 
 
-def build():
-    print("Собираю counter_workload в release…", flush=True)
+def build(program):
+    print(f"Собираю {program} в release…", flush=True)
     stream = command(["cargo", "build", "--locked", "--release", "--example",
-                      "counter_workload", "--message-format=json-render-diagnostics"],
+                      program, "--message-format=json-render-diagnostics"],
                      stdout=subprocess.PIPE).stdout
     for line in stream.splitlines():
         item = json.loads(line)
-        if item.get("target", {}).get("name") == "counter_workload" and item.get("executable"):
+        if item.get("target", {}).get("name") == program and item.get("executable"):
             return item["executable"]
-    raise RuntimeError("Cargo не сообщил путь к counter_workload")
+    raise RuntimeError(f"Cargo не сообщил путь к {program}")
 
 
 def system_info():
@@ -95,14 +95,16 @@ def record(tool, trace, folder, args):
                  "--launch", "--", *args], stdout=log, stderr=subprocess.STDOUT, timeout=240)
 
 
-def run(folder, tool, smoke):
-    binary = build()
+def run(folder, tool, smoke, dynamic):
+    binary = build("dynamic_workload" if dynamic else "counter_workload")
+    cases = [("bfs", 0, 50000), ("topo", 0, 30000), ("churn", 0, 200000)] if dynamic else CASES
     (folder / "system.json").write_text(json.dumps(system_info(), indent=2))
     results = []
     ok = True
-    for op, payload, count in CASES:
+    for op, payload, count in cases:
         expected = None
-        for layout in ("embedded", "separate"):
+        layouts = ("generation", "cross") if op == "churn" else ("generation", "hash")
+        for layout in layouts if dynamic else ("embedded", "separate"):
             label = f"{op}-{payload}-{layout}"
             print(f"[{len(results)+1}/6] {label}", flush=True)
             sub = folder / label
@@ -146,7 +148,9 @@ def run(folder, tool, smoke):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--smoke", action="store_true", help="Проверить шесть нагрузок без Instruments")
-    smoke = parser.parse_args().smoke
+    parser.add_argument("--dynamic", action="store_true", help="Удаление и обходы изменяемого графа")
+    options = parser.parse_args()
+    smoke = options.smoke
     if sys.platform != "darwin":
         parser.error("Для этой записи нужна macOS с Xcode")
     os.umask(0o077)
@@ -158,7 +162,7 @@ def main():
     ok = False
     try:
         tool = None if smoke else capture("xcrun", "--find", "xctrace")
-        ok = run(folder, tool, smoke)
+        ok = run(folder, tool, smoke, options.dynamic)
     except (OSError, ValueError, RuntimeError, subprocess.SubprocessError,
             KeyError, ET.ParseError, KeyboardInterrupt) as error:
         reason = str(error) or "Прервано пользователем"

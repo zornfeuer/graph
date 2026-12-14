@@ -15,3 +15,4 @@ jobs:
       - run: cargo +stable clippy --locked --all-targets --all-features -- -D warnings
       - run: cargo +stable test --locked --all-features
       - run: cargo +stable test --locked --no-default-features
+      - run: python3 scripts/check_dynamic.py

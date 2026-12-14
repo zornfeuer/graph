@@ -1,0 +1,7 @@
+operation,payload,layout,iterations,ns_per_iteration,intervals,coverage_pct,super_pct,unit,ns_per_unit,useful_pct,processing_pct,delivery_pct,discarded_pct
+bfs,0,generation,50000,5531.97,206,99.785,100.0,edge,1.80136,69.568,20.785,2.235,7.413
+bfs,0,hash,50000,90268.515,4856,99.927,100.0,edge,29.39385,47.593,37.65,0.662,14.096
+topo,0,generation,30000,13969.196,352,99.936,100.0,edge,4.54874,66.881,13.037,15.009,5.073
+topo,0,hash,30000,139428.267,4490,99.929,100.0,edge,45.40158,49.747,37.04,1.402,11.811
+churn,0,generation,200000,11852.049,2496,99.922,100.0,replacement,1481.50607,48.309,24.009,25.052,2.631
+churn,0,cross,200000,964.701,103,100.0,100.0,replacement,120.58758,39.206,58.339,0.124,2.331

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 396">
+<rect width="860" height="396" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#192d46" font-size="15">
+<text x="24" y="34" font-size="20">Apple M5 · CPU Bottlenecks · доля пропускной способности</text>
+<rect x="26" y="57" width="13" height="13" fill="#137567"/>
+<text x="47" y="69">Useful</text>
+<rect x="226" y="57" width="13" height="13" fill="#ba4d21"/>
+<text x="247" y="69">Processing</text>
+<rect x="426" y="57" width="13" height="13" fill="#36589a"/>
+<text x="447" y="69">Delivery</text>
+<rect x="626" y="57" width="13" height="13" fill="#9272a5"/>
+<text x="647" y="69">Discarded</text>
+<text x="24" y="115">bfs · Generation</text>
+<rect x="245" y="94" width="410.45120000000003" height="31" fill="#137567"><title>69.568%</title></rect>
+<text x="450.2256" y="115" text-anchor="middle" fill="white">69.6%</text>
+<rect x="655.4512" y="94" width="122.6315" height="31" fill="#ba4d21"><title>20.785%</title></rect>
+<text x="716.76695" y="115" text-anchor="middle" fill="white">20.8%</text>
+<rect x="778.0826999999999" y="94" width="13.1865" height="31" fill="#36589a"><title>2.235%</title></rect>
+<rect x="791.2692" y="94" width="43.736700000000006" height="31" fill="#9272a5"><title>7.413%</title></rect>
+<text x="24" y="159">bfs · Hash</text>
+<rect x="245" y="138" width="280.79870000000005" height="31" fill="#137567"><title>47.593%</title></rect>
+<text x="385.39935" y="159" text-anchor="middle" fill="white">47.6%</text>
+<rect x="525.7987" y="138" width="222.135" height="31" fill="#ba4d21"><title>37.65%</title></rect>
+<text x="636.8662" y="159" text-anchor="middle" fill="white">37.6%</text>
+<rect x="747.9337" y="138" width="3.9058000000000006" height="31" fill="#36589a"><title>0.662%</title></rect>
+<rect x="751.8395" y="138" width="83.16640000000001" height="31" fill="#9272a5"><title>14.096%</title></rect>
+<text x="793.4227000000001" y="159" text-anchor="middle" fill="white">14.1%</text>
+<text x="24" y="217">topo · Generation</text>
+<rect x="245" y="196" width="394.59790000000004" height="31" fill="#137567"><title>66.881%</title></rect>
+<text x="442.29895" y="217" text-anchor="middle" fill="white">66.9%</text>
+<rect x="639.5979" y="196" width="76.91830000000002" height="31" fill="#ba4d21"><title>13.037%</title></rect>
+<text x="678.05705" y="217" text-anchor="middle" fill="white">13.0%</text>
+<rect x="716.5162" y="196" width="88.5531" height="31" fill="#36589a"><title>15.009%</title></rect>
+<text x="760.7927500000001" y="217" text-anchor="middle" fill="white">15.0%</text>
+<rect x="805.0693" y="196" width="29.930700000000005" height="31" fill="#9272a5"><title>5.073%</title></rect>
+<text x="24" y="261">topo · Hash</text>
+<rect x="245" y="240" width="293.50730000000004" height="31" fill="#137567"><title>49.747%</title></rect>
+<text x="391.75365" y="261" text-anchor="middle" fill="white">49.7%</text>
+<rect x="538.5073" y="240" width="218.536" height="31" fill="#ba4d21"><title>37.04%</title></rect>
+<text x="647.7753" y="261" text-anchor="middle" fill="white">37.0%</text>
+<rect x="757.0433" y="240" width="8.2718" height="31" fill="#36589a"><title>1.402%</title></rect>
+<rect x="765.3151" y="240" width="69.6849" height="31" fill="#9272a5"><title>11.811%</title></rect>
+<text x="800.15755" y="261" text-anchor="middle" fill="white">11.8%</text>
+<text x="24" y="319">churn · Generation</text>
+<rect x="245" y="298" width="285.0231" height="31" fill="#137567"><title>48.309%</title></rect>
+<text x="387.51155" y="319" text-anchor="middle" fill="white">48.3%</text>
+<rect x="530.0231" y="298" width="141.65310000000002" height="31" fill="#ba4d21"><title>24.009%</title></rect>
+<text x="600.84965" y="319" text-anchor="middle" fill="white">24.0%</text>
+<rect x="671.6762" y="298" width="147.8068" height="31" fill="#36589a"><title>25.052%</title></rect>
+<text x="745.5796" y="319" text-anchor="middle" fill="white">25.1%</text>
+<rect x="819.483" y="298" width="15.5229" height="31" fill="#9272a5"><title>2.631%</title></rect>
+<text x="24" y="363">churn · Cross</text>
+<rect x="245" y="342" width="231.31540000000004" height="31" fill="#137567"><title>39.206%</title></rect>
+<text x="360.65770000000003" y="363" text-anchor="middle" fill="white">39.2%</text>
+<rect x="476.31540000000007" y="342" width="344.2001" height="31" fill="#ba4d21"><title>58.339%</title></rect>
+<text x="648.4154500000001" y="363" text-anchor="middle" fill="white">58.3%</text>
+<rect x="820.5155000000001" y="342" width="0.7316" height="31" fill="#36589a"><title>0.124%</title></rect>
+<rect x="821.2471" y="342" width="13.7529" height="31" fill="#9272a5"><title>2.331%</title></rect>
+</g></svg>

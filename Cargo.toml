@@ -37,3 +37,11 @@ required-features = ["cli"]
 [[bench]]
 name = "identity"
 harness = false
+
+[[bench]]
+name = "dynamic"
+harness = false
+
+[[example]]
+name = "dynamic_workload"
+required-features = ["cli"]
